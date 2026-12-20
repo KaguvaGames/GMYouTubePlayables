@@ -1,0 +1,32 @@
+{
+ "origin": "https://abc.usercontent.goog",
+ "csp": "default-src 'none'; script-src 'report-sample' 'self' 'unsafe-eval' 'unsafe-inline' blob: https://www.youtube.com/game_api/v0 https://www.youtube.com/game_api/v0/ https://www.youtube.com/game_api/v1 https://www.youtube.com/game_api/v1/; object-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' blob: data:; media-src 'self' blob:; font-src 'self' data: https://fonts.googleapis.com https://fonts.gstatic.com; connect-src 'self' blob: data:; sandbox allow-pointer-lock allow-same-origin allow-scripts; base-uri 'self'; manifest-src 'self'; worker-src 'self' blob:",
+ "fake": {
+  "https://www.youtube.com/game_api/v1": "../fake_ytgame.js"
+ },
+ "url": "/index.html?autotest=1&yt_fail=load,ad,score,lang&yt_undefined_error=1",
+ "steps": [
+  {
+   "until": "TEST inside",
+   "timeout": 180000
+  },
+  {
+   "click": [
+    640,
+    300
+   ]
+  },
+  {
+   "until": "RESULT=",
+   "timeout": 120000
+  },
+  {
+   "wait": 300
+  },
+  {
+   "shot": "end"
+  }
+ ],
+ "timeout": 600000,
+ "stopOnTimeout": true
+}

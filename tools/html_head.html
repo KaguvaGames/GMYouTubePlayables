@@ -1,0 +1,12 @@
+<GM_HTML5_PreHead>
+<script src="https://www.youtube.com/game_api/v1"></script>
+<script>
+/* GMYouTubePlayables: in Playables only YouTube says when to pause; GameMaker's own page-visibility listener stays out of it */
+(function () {
+  if (!(window.ytgame && ytgame.IN_PLAYABLES_ENV)) return;
+  var add = document.addEventListener;
+  document.addEventListener = function (type) { if (!/visibilitychange$/.test(type)) return add.apply(this, arguments); };
+})();
+</script>
+<style>html, body { height: 100%; overflow: hidden } canvas { display: block }</style>
+</GM_HTML5_PreHead>

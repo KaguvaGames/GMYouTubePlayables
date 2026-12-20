@@ -1,0 +1,29 @@
+{
+ "origin": "https://game.example.com",
+ "url": "/index.html?autotest=1&ytgame_mock=1&ytgame_mock_fail=load,interstitial,rewarded,score,language",
+ "steps": [
+  {
+   "until": "TEST inside",
+   "timeout": 180000
+  },
+  {
+   "click": [
+    640,
+    300
+   ]
+  },
+  {
+   "until": "RESULT=",
+   "timeout": 120000
+  },
+  {
+   "wait": 300
+  },
+  {
+   "shot": "end"
+  }
+ ],
+ "timeout": 600000,
+ "stopOnTimeout": true,
+ "fake": {}
+}

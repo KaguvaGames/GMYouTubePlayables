@@ -1,0 +1,25 @@
+{
+ "origin": "https://game.example.com",
+ "url": "/index.html?ytgame_mock=1",
+ "size": [
+  412,
+  780,
+  1,
+  true
+ ],
+ "steps": [
+  {
+   "until": "game ready",
+   "timeout": 180000
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "phone"
+  }
+ ],
+ "timeout": 600000,
+ "stopOnTimeout": true,
+ "fake": {}
+}

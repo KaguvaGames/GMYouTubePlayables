@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMYouTubePlayables_API",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMYouTubePlayables_API",
+  "parent":{"name":"GMYouTubePlayables","path":"folders/GMYouTubePlayables.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

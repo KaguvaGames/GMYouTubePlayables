@@ -1,0 +1,7 @@
+GMYouTubePlayables contains this work of others:
+
+- The demo's font picture (source/GMYouTubePlayables_gml/fonts/fnt_ui) is made from Noto Sans,
+  Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic),
+  under the SIL Open Font License 1.1 (text: https://openfontlicense.org). The extension itself doesn't need it.
+
+Not included: YouTube's SDK. The game's page loads it from www.youtube.com, under YouTube's terms.

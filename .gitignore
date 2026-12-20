@@ -1,0 +1,6 @@
+# test output
+# Igor / IDE output
+**/output/
+**/out/
+*.user
+.vs/
