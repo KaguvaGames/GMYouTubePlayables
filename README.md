@@ -10,6 +10,20 @@ YouTube Playables for GameMaker: YouTube's official SDK in an HTML5 game, with f
 
 [Guide](docs/GUIDE.md) with every function, YouTube's rules and how to send a game in. [Comparison](docs/COMPARISON.md) with Playgama's bridge. [Tests](TESTING.md).
 
+## When to use it
+
+**A good choice for:**
+
+- A web game for YouTube Playables, with YouTube's saves, ads, scores, language and sound switch.
+- Following YouTube's pause rule: the whole game and its sound stop, and the save is sent at once.
+- Testing in your own browser first: a pretend mode answers without YouTube.
+
+**Better with something else:**
+
+- One web game for many portals at once: Playgama's bridge covers more sites with one set of functions.
+- Developers YouTube hasn't accepted yet: Playables are by application, so a normal web export elsewhere is quicker.
+- Anyone who needs a proven path: it was tested with a stand-in, never on YouTube itself, with real ads or on real phones.
+
 ## Tests
 
 | Where | Result |
