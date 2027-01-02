@@ -73,13 +73,16 @@ function ui_draw_log(_x, _y, _w, _h, _size, _new = #FFFFFF, _old = #9AA4B2) {
 /// A short looped tune, made here so that the demo needs no sound file.
 function ui_make_tune() {
     var _rate = 22050, _notes = [392, 494, 587, 494, 440, 523, 659, 523], _len = _rate div 4, _n = _len * 8;
-    var _b = buffer_create(_n * 2, buffer_fixed, 2);
+    // 8-bit samples: GameMaker's HTML5 runner (2024.14) plays 16-bit ones moved down and cut off
+    var _b = buffer_create(_n, buffer_fixed, 1);
     for (var i = 0; i < _n; i++) {
         var _t = i mod _len;
-        var _v = sin(i / _rate * 2 * pi * _notes[i div _len]) * 6000 * exp(-_t / 2500) * min(1, _t / 60);
-        buffer_write(_b, buffer_s16, round(_v));
+        var _v = sin(i / _rate * 2 * pi * _notes[i div _len]) * 127 * exp(-_t / 2500) * min(1, _t / 60);
+        buffer_write(_b, buffer_u8, 128 + round(_v));
     }
-    return audio_create_buffer_sound(_b, buffer_s16, _rate, 0, _n * 2, audio_mono);
+    var _snd = audio_create_buffer_sound(_b, buffer_u8, _rate, 0, _n, audio_mono);
+    audio_sound_gain(_snd, 0.18, 0);
+    return _snd;
 }
 
 /// True when the page's address (or the command line) has name=1 or -name.
